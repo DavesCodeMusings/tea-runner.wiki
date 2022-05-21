@@ -31,8 +31,7 @@ Well, there are some things to be aware of if you use RSYNC_ROOT to restrict dir
 2. The _dest_ parameter is restricted to a single subdirectory level.
 3. The _dest_ parameter will be mangled if it contains unsafe characters. (See [werkzeug.utils.secure_filename](https://werkzeug.palletsprojects.com/en/2.1.x/utils/#werkzeug.utils.secure_filename) for more.)
 
-## Using RSYNC_ROOT
-
+### Using RSYNC_ROOT
 Here's an example with the /srv/www destination used previously.
 
 First, you add an entry in Tea Runner's config.ini to specify RSYNC_ROOT. The section you need to add looks like this:
@@ -58,6 +57,7 @@ http://destination.host:1706/rsync?dest=www
 
 >Serendipity! Not only does using RSYNC_ROOT help mitigate the problem of unsanitized input, it also makes the webhook URL cleaner.
 
+### One Caveat
 So what happens if you want to use RSYNC_ROOT and a multi-level subdirectory? For example, _dest=%2Fwww%2Ftest_ You might be hoping to see your repository files in /srv/www/test, but that's not what you'll get. Instead you'll see /srv/www_test.
 
 This is because of how `werkzeug.utils.secure_filename()` creates a filename to thwart malicious intent. To prevent a crafty person from doing something like _dest=../etc/passwd_ or similar, any forward slashes get converted to underscores. So while it helps keep you safe, it also limits you to a single subdirectory destination.
