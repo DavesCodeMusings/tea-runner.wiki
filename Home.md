@@ -27,8 +27,8 @@ You can also run it as a stand-alone app.
 
 1. Make sure you have rsync and docker-community packages installed on your host.
 2. Clone the tea-runner repo or copy the files locally.
-3. Run pip -r requirements.txt
-4. Run nohup tea-runner.py
+3. Run `pip -r requirements.txt`
+4. Run `nohup tea-runner.py`
 
 Okay, it's running. Now what?
 
