@@ -58,7 +58,7 @@ For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fw
 * %2Fsrv%2Fwww is the url-encoded path (/srv/www) of the destination directory.
 
 ### Tips for using the rsync action
-The parent directory for the dest parameter must exist. Taking the example above, /srv must exist or the rsync will fail.
+The parent directory for the _dest_ parameter must exist. Taking the example above, /srv must exist or the rsync will fail.
 
 You must have the destination directory (or parent directory) bind mounted to the Tea Runner container. See the sample [compose.yml](https://github.com/DavesCodeMusings/tea-runner/blob/main/compose.yml) for hints.
 
