@@ -56,6 +56,12 @@ Becomes this:
 http://destination.host:1706/rsync?dest=www
 ```
 
+Or even this (if the repo is called www):
+
+```
+http://destination.host:1706/rsync
+```
+
 >Serendipity! Not only does using RSYNC_ROOT help mitigate the problem of unsanitized input, it also makes the webhook URL a whole lot prettier.
 
 ### One Caveat
