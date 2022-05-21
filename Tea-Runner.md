@@ -20,7 +20,7 @@ Sound good to you? Keep reading.
 ## How do I get it running?
 Tea Runner is available as a Docker container. This is the quickest and easiest way to get started.
 
-Use docker-compose and the supplied [compose.yml](https://raw.githubusercontent.com/DavesCodeMusings/tea-runner/main/compose.yml) file to get it running.
+Clone the repository and use docker-compose and the supplied [compose.yml](https://raw.githubusercontent.com/DavesCodeMusings/tea-runner/main/compose.yml) file to get it running.
  
 You can also run it as a stand-alone app.
 
