@@ -70,3 +70,8 @@ So what happens if you want to use RSYNC_ROOT with _dest=_ and a multi-level sub
 This www_test name is because of how `werkzeug.utils.secure_filename()` creates a filename to thwart malicious intent. To prevent a crafty person from doing something like _dest=../etc/passwd_ or similar, any forward slashes get converted to underscores. So while it helps keep you safe, it also limits you to a single subdirectory destination.
 
 The restrictive permissions are the result of rsync creating the subdirectory that does not already exist. 
+
+## Example webhooks
+* http://destination.host:1706/rsync?dest=%2Fsrv%2Fftp - the repository contents go to /srv/ftp
+* http://destination.host:1706/rsync - the repository contents go to RSYNC_ROOT/repo-name, where RSYNC_ROOT is set in config.ini and repo-name is the name given to the Gitea repository.
+
