@@ -16,14 +16,15 @@ If you're looking at the _dest_ parameter and screaming, "but that's unsanitized
 2. Use the RSYNC_ROOT option in Tea Runner's config.ini.
 3. Do both.
 
-Consider the config.ini example below. This will prepend /srv to any path specified with the _dest_ parameter. It will also limit what can be passed with _dest_. See RSYNC_ROOT below for more on that.
+Consider the config.ini example below. This will prepend /srv to any path specified with the _dest_ parameter.
 
 ```
 [rsync]
 RSYNC_ROOT=/srv
 ```
 
-## RSYNC_ROOT
+Neat, right? RSYNC_ROOT for all!
+
 There are some things to be aware of if you use RSYNC_ROOT to restrict directories where content can go.
 
 1. The value of RSYNC_ROOT is prepended to any paths specified with the _dest_ parameter.
