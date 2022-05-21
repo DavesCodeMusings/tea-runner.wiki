@@ -2,7 +2,7 @@
 _Minimalist CI/CD for your Gitea_
 
 ## What is it?
-Tea Runner is a simple application that runs on a host and carries out actions whenever Gitea triggers it with a webhook. It's designed with minimalism in mind. It's much less capable than Gitlab pipelines or Github actions. But on the flip side, it's far easier to configure than Jenkins or Drone.
+Tea Runner is an application that runs on a host and carries out simple actions whenever Gitea triggers it with a webhook. It's designed with minimalism in mind. It's much less capable than Gitlab pipelines or Github actions. But on the flip side, it's far easier to configure than Jenkins or Drone.
 
 Out of the box, Tea Runner can:
 
