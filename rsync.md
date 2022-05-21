@@ -46,11 +46,15 @@ Now that this is in place, you need to adjust any Gitea webhooks that used _dest
 
 This:
 
+```
 http://destination.host:1706/rsync?dest=%2Fsrv%2Fwww
+```
 
 Becomes this:
 
+```
 http://destination.host:1706/rsync?dest=www
+```
 
 Not only does using RSYNC_ROOT help mitigate the problem of unsanitized input, it also makes the webhook URL cleaner.
 
