@@ -8,6 +8,7 @@ Here are a few things to keep in mind:
 
 * The directory for the _dest_ parameter must exist. Taking the example above, /srv/www must exist.
 * You must have the destination directory (or parent directory) bind mounted to the Tea Runner container. See the sample [compose.yml](https://github.com/DavesCodeMusings/tea-runner/blob/main/compose.yml) for hints.
+* Omitting the _dest_ parameter is the same as specifying _dest=repo-name_ where repo-name is the Gitea repository that triggere the action. This is most useful in combination with RSYNC_ROOT specified in config.ini (see below.)
 
 ## Security Considerations
 If you're looking at the _dest_ parameter and screaming, "but that's unsanitized user input!" congratulations, you passed web security 101. So how do you deal with this risk?
