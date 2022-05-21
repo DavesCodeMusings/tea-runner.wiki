@@ -54,7 +54,8 @@ For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fw
 * destination.host is the host where Tea Runner is running.
 * 1706 is the default Tea Runner port.
 * rsync is the action to be performed.
-* %2Fsrv%2Fwww is the url-encoded path (/srv/www) where the contents of the repository will be copied.
+* dest is a parameter sent to tell Tea Runner where to rsync the contents of the repository.
+* %2Fsrv%2Fwww is the url-encoded path (/srv/www) of the destination directory.
 
 ### Tips for using the rsync action
 The parent directory for the dest parameter must exist. Taking the example above, /srv must exist or the rsync will fail.
