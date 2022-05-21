@@ -53,3 +53,25 @@ Finally, test the webhook by first clicking the edit button and then clicking Te
 > Two options can help you with that. Both require editing Gitea's app.ini file and appending a section for webhook.
 
 ![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_app_ini.png)
+
+## Understanding for Tea Runner works
+The directory component of the URL indicates the action. Parameters are passed to actions query strings.
+
+For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fwww
+
+* destination.host is the host where Tea Runner is running.
+* 1706 is the default Tea Runner port.
+* rsync is the action to be performed.
+* %2Fsrv%2Fwww is the url-encoded path (/srv/www) where the contents of the repository will be copied.
+
+### Tips for using the rsync action
+The parent directory for the dest parameter must exist. Taking the example above, /srv must exist or the rsync will fail.
+
+You must have the destination directory (or parent directory) bind mounted to the Tea Runner container. See the sample [compose.yml](https://github.com/DavesCodeMusings/tea-runner/blob/main/compose.yml) for hints.
+
+### Using the docker build action
+An automated Docker build can be performed using a url like this: http://destination.host:1706/docker/build
+
+There are no parameters that need to be passed. The docker image name will be the same as the repository name. So for a repo called hello-docker, the image name will be hello-docker.
+
+You must have the Docker socket (usually /var/run/docker.sock) bind mounted to the Tea Runner container. See the sample [compose.yml](https://github.com/DavesCodeMusings/tea-runner/blob/main/compose.yml) for hints.
