@@ -59,7 +59,7 @@ For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fw
 
 ### Understanding available actions
 * [/rsync](rsync)
-* [/docker/build](docker build)
+* [/docker/build](docker-build)
 * [/test](test)
 
 ### Adding Custom Actions
