@@ -1,3 +1,4 @@
+# Tea Runner
 _Minimalist CI/CD for your Gitea_
 
 ## What is it?
@@ -24,7 +25,7 @@ Clone the repository and use docker-compose and the supplied [compose.yml](https
  
 You can also run it as a stand-alone app.
 
-1. Make sure you have rsync and docker-community installed on your host.
+1. Make sure you have rsync and docker-community packages installed on your host.
 2. Clone the tea-runner repo or copy the files locally.
 3. Run pip -r requirements.txt
 4. Run nohup tea-runner.py
@@ -36,11 +37,19 @@ Tea Runner performs actions based on webhooks from Gitea. Here's a quick illustr
 
 First, create a hello-www repository in Gitea and add the sample [index.html](https://raw.githubusercontent.com/DavesCodeMusings/tea-runner/main/test/rsync/index.html) file to the repository.
 
-Next, create a webhook.
+![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_new_repo.png)
 
-Finally, test the webhook.
+Next, add a webhook by accessing Settings > Webhooks.
+
+![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_add_webhook.png)
+
+Finally, test the webhook by first clicking the edit button and then clicking Test Delivery at the bottom of the page.
+
+![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_test_webhook.jpg)
 
 >### Things that can trip you up along the way
 >Gitea won't send webhooks to just anyone. Your host has to be on the allowed hosts list. And if you use TLS with self-signed certificates, you may run into problems with verification.
 >
 > Two options can help you with that. Both require editing Gitea's app.ini file and appending a section for webhook.
+
+![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_app_ini.png)
