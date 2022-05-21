@@ -58,8 +58,8 @@ For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fw
 * %2Fsrv%2Fwww is the url-encoded path (/srv/www) of the destination directory.
 
 ### Understanding available actions
-* [/rsync](rsync)
 * [/docker/build](docker-build)
+* [/rsync](rsync)
 * [/test](test)
 
 ### Adding Custom Actions
