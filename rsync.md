@@ -23,9 +23,9 @@ Consider the config.ini example below. This will prepend /srv to any path specif
 RSYNC_ROOT=/srv
 ```
 
-Neat, right? RSYNC_ROOT for all!
+Neat, right? "RSYNC_ROOT for all!" you're shouting.
 
-There are some things to be aware of if you use RSYNC_ROOT to restrict directories where content can go.
+Well, there are some things to be aware of if you use RSYNC_ROOT to restrict directories where content can go.
 
 1. The value of RSYNC_ROOT is prepended to any paths specified with the _dest_ parameter.
 2. The _dest_ parameter is restricted to a single subdirectory level.
