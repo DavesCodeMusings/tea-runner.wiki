@@ -28,3 +28,19 @@ You can also run it as a stand-alone app.
 2. Clone the tea-runner repo or copy the files locally.
 3. Run pip -r requirements.txt
 4. Run nohup tea-runner.py
+
+Okay, it's running. Now what?
+
+## Configuring Gitea
+Tea Runner performs actions based on webhooks from Gitea. Here's a quick illustrated example of configuring a webhook to publish web content whenever the hello-www repository is changed.
+
+First, create a hello-www repository in Gitea and add the sample [index.html](https://raw.githubusercontent.com/DavesCodeMusings/tea-runner/main/test/rsync/index.html) file to the repository.
+
+Next, create a webhook.
+
+Finally, test the webhook.
+
+>### Things that can trip you up along the way
+>Gitea won't send webhooks to just anyone. Your host has to be on the allowed hosts list. And if you use TLS with self-signed certificates, you may run into problems with verification.
+>
+> Two options can help you with that. Both require editing Gitea's app.ini file and appending a section for webhook.
