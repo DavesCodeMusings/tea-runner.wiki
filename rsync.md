@@ -56,7 +56,7 @@ Becomes this:
 http://destination.host:1706/rsync?dest=www
 ```
 
-Or even this (if the repo is called www):
+Or even this (if the repo is named www):
 
 ```
 http://destination.host:1706/rsync
