@@ -46,7 +46,7 @@ Finally, test the webhook by first clicking the edit button and then clicking Te
 >
 > Two options can help you with that. Both require editing Gitea's app.ini file and appending a section for webhook. ([Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_app_ini.png))
 
-## Understanding for Tea Runner works
+## Understanding How Tea Runner Works
 The directory component of the URL indicates the action. Parameters are passed to actions query strings.
 
 For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fwww
