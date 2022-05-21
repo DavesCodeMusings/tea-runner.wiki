@@ -16,7 +16,7 @@ Do GitOps with Tea Runner.
 
 Commit a change to your website code and it's automatically rsync'd to your web server's root directory. Commit a change to your Dockerfile and a new image is automatically built for you.
 
-Sound good to you? Keep reading.
+Sound good? Keep reading.
 
 ## How do I get it running?
 Tea Runner is available as a Docker container. This is the quickest and easiest way to get started.
