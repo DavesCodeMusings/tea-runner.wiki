@@ -13,7 +13,10 @@ Here are a few things to keep in mind:
 If you're looking at the _dest_ parameter and screaming, "but that's unsanitized user input!" congratulations, you passed web security 101. So how do you deal with this risk?
 
 1. Use the containerized version of Tea Runner and only bind mount the paths you need. For example, if you're planning to rsync web content, only bind mount /srv/www.
-2. Use the RSYNC_ROOT option in Tea Runner's config.ini. Consider the example below. This will prepend /srv to any path specified with the _dest_ parameter. It will also limit what can be passed with _dest_. See RSYNC_ROOT below for more on that.
+2. Use the RSYNC_ROOT option in Tea Runner's config.ini.
+3. Do both.
+
+Consider the config.ini example below. This will prepend /srv to any path specified with the _dest_ parameter. It will also limit what can be passed with _dest_. See RSYNC_ROOT below for more on that.
 
 ```
 [rsync]
