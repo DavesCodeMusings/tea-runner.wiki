@@ -65,7 +65,8 @@ http://destination.host:1706/rsync
 >Serendipity! Not only does using RSYNC_ROOT help mitigate the problem of unsanitized input, it also makes the webhook URL a whole lot prettier.
 
 ### One Caveat
-So what happens if you want to use RSYNC_ROOT with _dest=_ and a multi-level subdirectory? For example, _dest=%2Fwww%2Ftest_ You might be hoping to see your repository files in /srv/www/test, but that's not what you'll get. Instead you'll see /srv/www_test.
+So what happens if you want to use RSYNC_ROOT with _dest=_ and a multi-level subdirectory? For example, _dest=%2Fwww%2Ftest_ You might be hoping to see your repository files in /srv/www/test, but that's not what you'll get. Instead you'll see a new directory of /srv/www_test with very restricted permissions.
 
-This is because of how `werkzeug.utils.secure_filename()` creates a filename to thwart malicious intent. To prevent a crafty person from doing something like _dest=../etc/passwd_ or similar, any forward slashes get converted to underscores. So while it helps keep you safe, it also limits you to a single subdirectory destination.
+This www_test name is because of how `werkzeug.utils.secure_filename()` creates a filename to thwart malicious intent. To prevent a crafty person from doing something like _dest=../etc/passwd_ or similar, any forward slashes get converted to underscores. So while it helps keep you safe, it also limits you to a single subdirectory destination.
 
+The restrictive permissions are the result of rsync creating the subdirectory that does not already exist. 
