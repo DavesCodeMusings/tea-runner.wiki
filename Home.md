@@ -33,7 +33,7 @@ You can also run it as a stand-alone app.
 Okay, it's running. Now what?
 
 ## Configuring Gitea to Use Tea Runner
-Tea Runner performs actions based on webhooks from Gitea. Here's a quick illustrated example of configuring a webhook to publish web content whenever the hello-www repository is changed.
+Tea Runner performs actions based on webhooks from Gitea. Here's a quick example of configuring a webhook to publish web content whenever the hello-www repository is changed.
 
 First, create a hello-www repository in Gitea and add the sample [index.html](https://raw.githubusercontent.com/DavesCodeMusings/tea-runner/main/test/rsync/index.html) file to the repository. ([Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_new_repo.png))
 
