@@ -56,7 +56,7 @@ Becomes this:
 http://destination.host:1706/rsync?dest=www
 ```
 
-Not only does using RSYNC_ROOT help mitigate the problem of unsanitized input, it also makes the webhook URL cleaner.
+>Serendipity! Not only does using RSYNC_ROOT help mitigate the problem of unsanitized input, it also makes the webhook URL cleaner.
 
 So what happens if you want to use RSYNC_ROOT and a multi-level subdirectory? For example, _dest=%2Fwww%2Ftest_ You might be hoping to see your repository files in /srv/www/test, but that's not what you'll get. Instead you'll see /srv/www_test.
 
