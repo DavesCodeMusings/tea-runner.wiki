@@ -29,9 +29,11 @@ Well, there are some things to be aware of if you use RSYNC_ROOT to restrict dir
 
 1. The value of RSYNC_ROOT is prepended to any paths specified with the _dest_ parameter.
 2. The _dest_ parameter is restricted to a single subdirectory level.
-3. The _dest_ parameter will be mangled if it contains unsafe characters. (See [werkzeug.utils.secure_filename()](https://werkzeug.palletsprojects.com/en/2.1.x/utils/#werkzeug.utils.secure_filename) for more.)
+3. The _dest_ parameter will be mangled if it contains unsafe characters. (See [werkzeug.utils.secure_filename](https://werkzeug.palletsprojects.com/en/2.1.x/utils/#werkzeug.utils.secure_filename) for more.)
 
-Here's an example using the /srv/www destination.
+## Using RSYNC_ROOT
+
+Here's an example with the /srv/www destination used previously.
 
 First, you add an entry in Tea Runner's config.ini to specify RSYNC_ROOT. The section you need to add looks like this:
 
@@ -40,7 +42,7 @@ First, you add an entry in Tea Runner's config.ini to specify RSYNC_ROOT. The se
 RSYNC_ROOT=/srv
 ```
 
-Now that this is in place, you need to adjust any webhooks that used _dest=/srv/www_ and remove the parent directory of /srv. In other words...
+Now that this is in place, you need to adjust any Gitea webhooks that used _dest=/srv/www_ and remove the parent directory of /srv. In other words...
 
 This:
 
