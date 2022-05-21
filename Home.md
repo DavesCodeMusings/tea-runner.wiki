@@ -57,22 +57,12 @@ For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fw
 * dest is a parameter sent to tell Tea Runner where to rsync the contents of the repository.
 * %2Fsrv%2Fwww is the url-encoded path (/srv/www) of the destination directory.
 
-### Tips for using the /rsync action
-The parent directory for the _dest_ parameter must exist. Taking the example above, /srv must exist or the rsync will fail.
+### Understanding available actions
+* [/rsync](rsync)
+* [/docker/build](docker build)
+* [/test](test)
 
-You must have the destination directory (or parent directory) bind mounted to the Tea Runner container. See the sample [compose.yml](https://github.com/DavesCodeMusings/tea-runner/blob/main/compose.yml) for hints.
-
-### Using the /docker/build action
-An automated Docker build can be performed using a url like this: http://destination.host:1706/docker/build
-
-There are no parameters that need to be passed. The docker image name will be the same as the repository name. So for a repo called hello-docker, the image name will be hello-docker.
-
-You must have the Docker socket (usually /var/run/docker.sock) bind mounted to the Tea Runner container. See the sample [compose.yml](https://github.com/DavesCodeMusings/tea-runner/blob/main/compose.yml) for hints.
-
-### The /test action
-You can send an HTTP POST to http://destination.host:1706/test and receive information about the request in the Tea Runner log output. Use the --debug option to get the maximum amount of information.
-
-## Adding Actions
+### Adding Custom Actions
 Tea Runner is a Python Flask app. Python is pretty easy to learn. Take a look at [tea_runner.py](https://github.com/DavesCodeMusings/tea-runner/blob/main/tea_runner.py) and you can probably figure it out.
 
 There are a couple of helper functions: `check_authorized()` and `git_clone()` that you'll want to include in any custom routes.
