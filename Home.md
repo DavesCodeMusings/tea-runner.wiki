@@ -44,7 +44,7 @@ Finally, test the webhook by first clicking the edit button and then clicking Te
 >### Things that can trip you up along the way
 >Gitea won't send webhooks to just anyone. Your host has to be on the allowed hosts list. And if you use TLS with self-signed certificates, you may run into problems with verification.
 >
-> Two options can help you with that. Both require editing Gitea's app.ini file and appending a section for webhook. ([Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_app_ini.png))
+> Two options can help you with that: ALLOWED_HOST_LIST and SKIP_TLS_VERIFY. Both require editing Gitea's app.ini file and appending a section for webhook. ([Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_app_ini.png))
 
 ## Understanding How Tea Runner Works
 The directory component of the URL indicates the action. Parameters are passed to actions query strings.
