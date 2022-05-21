@@ -28,7 +28,7 @@ Neat, right? "RSYNC_ROOT for all!" you're shouting.
 
 Well, there are some things to be aware of if you use RSYNC_ROOT to restrict directories where content can go.
 
-1. The value of RSYNC_ROOT is prepended to any paths specified with the _dest_ parameter.
+1. The value of RSYNC_ROOT is prepended to any paths specified with the _dest_ parameter (or the implied dest of the repo-name.)
 2. The _dest_ parameter is restricted to a single subdirectory level.
 3. The _dest_ parameter will be mangled if it contains unsafe characters. (See [werkzeug.utils.secure_filename](https://werkzeug.palletsprojects.com/en/2.1.x/utils/#werkzeug.utils.secure_filename) for more.)
 
