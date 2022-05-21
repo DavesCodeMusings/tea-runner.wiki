@@ -37,22 +37,22 @@ Tea Runner performs actions based on webhooks from Gitea. Here's a quick illustr
 
 First, create a hello-www repository in Gitea and add the sample [index.html](https://raw.githubusercontent.com/DavesCodeMusings/tea-runner/main/test/rsync/index.html) file to the repository.
 
-![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_new_repo.png)
+[Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_new_repo.png)
 
 Next, add a webhook by accessing Settings > Webhooks.
 
-![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_add_webhook.png)
+[Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_add_webhook.png)
 
 Finally, test the webhook by first clicking the edit button and then clicking Test Delivery at the bottom of the page.
 
-![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_test_webhook.jpg)
+[Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_test_webhook.jpg)
 
 >### Things that can trip you up along the way
 >Gitea won't send webhooks to just anyone. Your host has to be on the allowed hosts list. And if you use TLS with self-signed certificates, you may run into problems with verification.
 >
 > Two options can help you with that. Both require editing Gitea's app.ini file and appending a section for webhook.
 
-![Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_app_ini.png)
+[Screenshot](https://github.com/DavesCodeMusings/tea-runner/blob/main/wiki-images/Gitea_app_ini.png)
 
 ## Understanding for Tea Runner works
 The directory component of the URL indicates the action. Parameters are passed to actions query strings.
