@@ -10,7 +10,7 @@ Out of the box, Tea Runner can:
 * Build a new Docker image on a remote host.
 
 ## Why should I care?
-Maybe you run Gitea on a home network. You like the idea of automated deployments when you make changes to your repository, but setting up a full-blown CI/CD application like Jenkins or Drone seems like a lot of overhead for your simple needs.
+Maybe you run Gitea on a home network. You like the idea of automated deployments when you make changes to your repository, but setting up a full-blown CI/CD application like Jenkins or Drone seems like a lot of overhead for your needs.
 
 Do GitOps with Tea Runner.
 
