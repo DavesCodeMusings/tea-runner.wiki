@@ -6,7 +6,7 @@ Here's what happens on the host where Tea Runner is running:
 
 Here are a few things to keep in mind:
 
-* The directory for the _dest_ parameter must exist. Taking the example above, /srv must exist or the rsync will fail.
+* The directory for the _dest_ parameter must exist. Taking the example above, /srv/www must exist.
 * You must have the destination directory (or parent directory) bind mounted to the Tea Runner container. See the sample [compose.yml](https://github.com/DavesCodeMusings/tea-runner/blob/main/compose.yml) for hints.
 
 ## Security Considerations
