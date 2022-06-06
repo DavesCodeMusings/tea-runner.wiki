@@ -65,11 +65,9 @@ For example, consider the URL http://destination.host:1706/rsync?dest=%2Fsrv%2Fw
 ### Adding Custom Actions
 Tea Runner is a Python Flask app. Python is pretty easy to learn. Take a look at [tea_runner.py](https://github.com/DavesCodeMusings/tea-runner/blob/main/tea_runner.py) and you can probably figure it out.
 
-There are a couple of helper functions: `check_authorized()` and `git_clone()` that you'll want to include in any custom routes.
+There is a helper function called `git_clone()` that you'll want to include in any custom routes.
 
-`check_authorized()` will check the requestor IP address and drop anything not coming from the Gitea host. (You can comment out the GITEA_HOST_IP in config.ini, so don't leave out check_authorized() just because you don't care where the requests come from.)
-
-`git_clone()` will clone the repository that sent the webhook. It's best to clone into a temporary directory like the included actions do. Follow the code in /rsync and /docker/build.
+`git_clone()` will clone the repository whose name is sent with the webhook. It's best to clone into a temporary directory like the included actions do. Follow the code in /rsync and /docker/build.
 
 Next, if you need additional binaries to get the action to work, define the path as a variable and add a check for them at the top of tea_runner.py. Look at RSYNC_BIN and DOCKER_BIN as examples.
 
